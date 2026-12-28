@@ -9,8 +9,8 @@
         "email": "adityaudata@gmail.com",
         "image": "profile.png",
         "heroImage": "data.svg",
-        "resumeUrl": "https://drive.google.com/file/d/1y9C-2O76TWdYvQitdCtnsd1UkKhNDlWA/view?usp=sharing",
-        "about": "My name is UDATA ADITYA. I am a passionate and enthusiastic programmer dedicated to honing my skills in software development. As a quick learner with a self-driven attitude, I thrive on exploring new technologies and tackling complex problems. I have a strong interest in all aspects of web application development, and I am committed to making the web more accessible and innovative. My core expertise lies in JavaScript, Java which I leverage to create dynamic and efficient applications. I am actively seeking job opportunities that align with my skills and interests."
+        "resumeUrl": "https://drive.google.com/file/d/1fvade6aPkr3l4wht6XpwhXN_g91gmWUS/view?usp=sharing",
+        "about": "I'm a Software Engineer with 2+ years of experience building scalable backend and distributed systems with Java, Spring Boot, microservices and AWS. I've worked on multi-tenant enterprise platforms. I implemented the Model Context Protocol (MCP) over Streamable HTTP so AI agents can use backend tools, handling about 1M requests a day. I also built a billing and storage metrics platform for 10K+ tenants, and asynchronous document pipelines that process millions of uploads daily. \nI care about system design, performance and production reliability. That includes tracing issues with OpenTelemetry and Grafana, tuning bulk imports of 500K+ documents, and fixing security vulnerabilities before they ship. Lately I've been building AI-powered systems with RAG and Spring AI, including a document intelligence platform with Kafka-based ingestion and semantic search over PGVector. I enjoy turning hard backend problems into simple, dependable systems."
     },
     "socials": [
         { "name": "leetcode", "url": "https://leetcode.com/u/____aditya17/" },
@@ -23,6 +23,9 @@
     "skills": [
         { "name": "Java", "icon": "java" },
         { "name": "DSA", "icon": "dsa" },
+        { "name": "AI", "icon": "ai" },
+        { "name": "LLM", "icon": "llm" },
+        { "name": "MCP", "icon": "mcp" },
         { "name": "HTML", "icon": "html" },
         { "name": "CSS", "icon": "css" },
         { "name": "Javascript", "icon": "javascript" },
@@ -30,6 +33,7 @@
         { "name": "React", "icon": "react" },
         { "name": "Tailwind", "icon": "tailwind" },
         { "name": "MongoDB", "icon": "mongodb" },
+        { "name": "PostgreSQL", "icon": "postgresql" },
         { "name": "MYSQL", "icon": "mysql" },
         { "name": "Prisma", "icon": "prisma" },
         { "name": "Git", "icon": "git" },

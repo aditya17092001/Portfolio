@@ -1,11 +1,7 @@
-import React, { useEffect } from 'react'
-import getBlogImg from '../../img/blog.png'
+﻿import React, { useEffect } from 'react'
 import MProjectCard from './MProjectCard'
-import newsImg from '../../img/news.jpeg'
-import ayoImg from '../../img/AYO.jpg'
-import healthImg from '../../img/health.jpeg'
-import chatImg from '../../img/chat.jpg'
 import gsap from 'gsap';
+import { projects, resolveImage } from '../../data';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 
@@ -52,25 +48,16 @@ const MProject = React.forwardRef((props, ref) => {
         <div ref={ref} className='mt-5 overflow-hidden'>
             <div className='text-3xl font-bold text-pink-600 flex justify-center' id='projectHeading'>Projects</div>
 
-            <div className='flex flex-wrap justify-between' id='projects'>
-                <div>
-                    <MProjectCard title={"GetBlog"} img={getBlogImg} description={"A blogging website where users can read and post the blog's.."} techStack={"React, Typescript, Hono, Prisma ORM, SQL"} liveLink={"https://getblogudataaditya.netlify.app/"} GitHubRepo={"https://github.com/aditya17092001/GetBlogs"}/>
-                </div>
-                <div>
-                    <MProjectCard title={"NewsMonkey"} img={newsImg} description={"Live news updates are categorized into different types and fetch real-time news from an API.."} techStack={"React, BottstrapCSS"} liveLink={"https://adityaudatanewsmonkey.netlify.app/"} GitHubRepo={"https://github.com/aditya17092001/NewsMonkey/tree/main"}/>
-                </div>
-                <div>
-                    <MProjectCard title={"AYO"} img={ayoImg} description={"A hotel searching system helps users to find hotels based on their requirements.."} techStack={"Java, Servlets, JDBC, JSP, SQL, HTML, CSS"} GitHubRepo={"https://github.com/aditya17092001/HotelSearchingSystem-AYO"}/>
-                </div>
-                <div>
-                    <MProjectCard title={"E-HeathCare"} img={healthImg} description={"A healthcare system that helps the government and autonomous bodies track the disease easily.."} techStack={"Java, Servlets, JDBC, JSP, SQL, HTML, CSS"} GitHubRepo={"https://github.com/aditya17092001/E-Healthcare-System"}/>
-                </div>
-                <div>
-                    <MProjectCard title={"Chatting Application"} img={chatImg} description={"A chatting application designed for desktops, which helps organizations to communicate easier and faster.."} techStack={"Java, JavaFX, Swings, Web Sockets"} GitHubRepo={"https://github.com/aditya17092001/Chatting-Application"}/>
-                </div>
+            <div className='grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 px-4 sm:px-10 mt-6 justify-items-center' id='projects'>
+                {projects.map((p) => (
+                    <div key={p.title} className='w-full flex justify-center'>
+                        <MProjectCard title={p.title} img={resolveImage(p.image)} description={p.description} techStack={p.techStack} liveLink={p.liveLink || undefined} GitHubRepo={p.repo} />
+                    </div>
+                ))}
             </div>
         </div>
     )
 });
 
 export default MProject
+

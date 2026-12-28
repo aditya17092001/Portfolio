@@ -3,6 +3,7 @@ import educationImg from '../../img/education.png';
 import MEducationCard from './MEducationCard';
 import { useEffect } from 'react';
 import gsap from 'gsap';
+import { education } from '../../data';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -65,19 +66,15 @@ const MEducation = React.forwardRef((props, ref) => {
         <div ref={ref} className='overflow-hidden pb-10'>
             <div className='flex justify-center text-3xl mt-10 font-bold' id='eduHeading'>Education</div>
             <div className='flex flex-col justify-center' id='eduImg'>
-                <img src={educationImg} alt="" sizes="" srcset="" />
+                <img src={educationImg} alt="" />
             </div>
             <div className='flex'>
                 <div className='w-full p-2' id='eduDetails'>
-                    <div className=' mt-10 rounded-3xl bg-gray-800'>
-                        <div className=' flex justify-center'><MEducationCard year={"2020-2024"} institutionName={"St. Peter's Engineering College"} level={"B.Tech"} cgpa={"9.10"}/></div>
-                    </div>
-                    <div className='mt-10 rounded-3xl bg-gray-800'>
-                        <div className='flex justify-center'><MEducationCard year={"2018-2020"} institutionName={"Bhashyam IIT-JEE Jr College"} level={"INTERMEDIATE-XII"} percentage={"86.7"}/></div>
-                    </div>
-                    <div className='mt-10 rounded-3xl bg-gray-800'>
-                        <div className='flex justify-center'><MEducationCard year={"2017-2018"} institutionName={"Bhashyam High School"} level={"SSC-X"} cgpa={"9.70"}/></div>
-                    </div>
+                    {education.map((e) => (
+                        <div key={e.year + e.institution} className=' mt-10 rounded-3xl bg-gray-800'>
+                            <div className=' flex justify-center'><MEducationCard year={e.year} institutionName={e.institution} level={e.shortLevel || e.level} cgpa={e.cgpa} percentage={e.percentage}/></div>
+                        </div>
+                    ))}
                     
                 </div>
             </div>

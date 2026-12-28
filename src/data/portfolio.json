@@ -1,0 +1,120 @@
+﻿{
+    "profile": {
+        "name": "Udata Aditya",
+        "role": "Software Engineer",
+        "headline": "with 2+ years of experience building scalable backend and distributed systems",
+        "birthday": "17th September 2001",
+        "address": "Hyderabad, Telangana, India",
+        "phone": "+91-7330765431",
+        "email": "adityaudata@gmail.com",
+        "image": "profile.png",
+        "heroImage": "data.svg",
+        "resumeUrl": "https://drive.google.com/file/d/1y9C-2O76TWdYvQitdCtnsd1UkKhNDlWA/view?usp=sharing",
+        "about": "My name is UDATA ADITYA. I am a passionate and enthusiastic programmer dedicated to honing my skills in software development. As a quick learner with a self-driven attitude, I thrive on exploring new technologies and tackling complex problems. I have a strong interest in all aspects of web application development, and I am committed to making the web more accessible and innovative. My core expertise lies in JavaScript, Java which I leverage to create dynamic and efficient applications. I am actively seeking job opportunities that align with my skills and interests."
+    },
+    "socials": [
+        { "name": "leetcode", "url": "https://leetcode.com/u/____aditya17/" },
+        { "name": "geeksforgeeks", "url": "https://www.geeksforgeeks.org/user/adityaudata/" },
+        { "name": "codeforces", "url": "https://codeforces.com/profile/____aditya17" },
+        { "name": "github", "url": "https://github.com/aditya17092001/" },
+        { "name": "linkedin", "url": "https://www.linkedin.com/in/udata-aditya-aa220023a" },
+        { "name": "x", "url": "https://x.com/aditya_udata" }
+    ],
+    "skills": [
+        { "name": "Java", "icon": "java" },
+        { "name": "DSA", "icon": "dsa" },
+        { "name": "HTML", "icon": "html" },
+        { "name": "CSS", "icon": "css" },
+        { "name": "Javascript", "icon": "javascript" },
+        { "name": "Typescript", "icon": "typescript" },
+        { "name": "React", "icon": "react" },
+        { "name": "Tailwind", "icon": "tailwind" },
+        { "name": "MongoDB", "icon": "mongodb" },
+        { "name": "MYSQL", "icon": "mysql" },
+        { "name": "Prisma", "icon": "prisma" },
+        { "name": "Git", "icon": "git" },
+        { "name": "Docker", "icon": "docker" }
+    ],
+    "experience": [
+        {
+            "company": "INFOR",
+            "role": "Software Engineer Associate",
+            "period": "Dec 2024 - Present",
+            "location": "Hyderabad, India",
+            "points": [
+                "Implemented MCP (Model Context Protocol) over Streamable HTTP, unifying backend tools for AI agents and supporting approximately 1M requests daily.",
+                "Built a multi-tenant billing and storage metrics platform using Spring Batch, AWS S3, SQS, and EventBridge, automating usage processing and billing for 10K+ tenants.",
+                "Developed scalable Spring Boot microservices and asynchronous document processing pipelines using AWS SQS, supporting high-throughput storage metadata processing and millions of document uploads daily.",
+                "Optimized the IDM Import Tool for large-scale document ingestion, investigating memory bottlenecks and Out-of-Memory errors during bulk imports exceeding 500K documents.",
+                "Developed a proof of concept for GenAI support in private document spaces, focusing on secure document access, indexing boundaries, and semantic retrieval.",
+                "Implemented OpenTelemetry and Grafana for distributed tracing, metrics, and production monitoring; investigated telemetry discrepancies across Grafana, tenant logs, and Sumo Logic.",
+                "Remediated application security vulnerabilities identified through Veracode and AquaScan, addressing improper authorization and log injection vulnerabilities."
+            ]
+        },
+        {
+            "company": "KAARA Info Tech",
+            "role": "Associate Consultant Technology",
+            "period": "Oct 2024 - Dec 2024",
+            "location": "Hyderabad, India",
+            "points": [
+                "Upgraded the React Native and Node.js stack, reducing build failures by 30%.",
+                "Integrated Redux-Saga, reducing redundant API calls by 35%.",
+                "Improved frontend rendering performance by 45% through state optimization.",
+                "Refactored backend services, improving scalability and modular architecture.",
+                "Delivered responsive UI enhancements across Android and iOS platforms."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "title": "AI-Powered Document Intelligence - RAG Platform",
+            "image": "",
+            "description": "End-to-end Spring AI RAG platform for context-aware document Q&A with streaming responses and persistent conversation memory. Kafka-based ingestion pipeline (Tika parsing, chunking, retries, DLT), Gemini 768-d embeddings in PGVector, JWT/OTP security.",
+            "techStack": "Java 21, Spring Boot, Spring AI, Kafka, PostgreSQL, PGVector, Ollama, React",
+            "liveLink": "https://rag-aditya.netlify.app/",
+            "repo": "https://github.com/aditya17092001/RAG"
+        },
+        {
+            "title": "GetBlog",
+            "image": "blog.png",
+            "description": "A blogging website where users can read and post the blog's..",
+            "techStack": "React, Typescript, Hono, Prisma ORM, SQL",
+            "liveLink": "https://getblogudataaditya.netlify.app/",
+            "repo": "https://github.com/aditya17092001/GetBlogs"
+        },
+        {
+            "title": "NewsMonkey",
+            "image": "news.jpeg",
+            "description": "Live news updates are categorized into different types and fetch real-time news from an API..",
+            "techStack": "React, BootstrapCSS",
+            "liveLink": "https://adityaudatanewsmonkey.netlify.app/",
+            "repo": "https://github.com/aditya17092001/NewsMonkey/tree/main"
+        },
+        {
+            "title": "AYO",
+            "image": "AYO.jpg",
+            "description": "A hotel searching system helps users to find hotels based on their requirements..",
+            "techStack": "Java, Servlets, JDBC, JSP, SQL, HTML, CSS",
+            "repo": "https://github.com/aditya17092001/HotelSearchingSystem-AYO"
+        },
+        {
+            "title": "E-HeathCare",
+            "image": "health.jpeg",
+            "description": "A healthcare system that helps the government and autonomous bodies track the disease easily..",
+            "techStack": "Java, Servlets, JDBC, JSP, SQL, HTML, CSS",
+            "repo": "https://github.com/aditya17092001/E-Healthcare-System"
+        },
+        {
+            "title": "Chatting Application",
+            "image": "chat.jpg",
+            "description": "A chatting application designed for desktops, which helps organizations to communicate easier and faster..",
+            "techStack": "Java, JavaFX, Swings, Web Sockets",
+            "repo": "https://github.com/aditya17092001/Chatting-Application"
+        }
+    ],
+    "education": [
+        { "year": "2020-2024", "institution": "St. Peter's Engineering College", "level": "BACHELORS OF TECHNOLOGY", "shortLevel": "B.Tech", "cgpa": "9.10" },
+        { "year": "2018-2020", "institution": "Bhashyam IIT-JEE Jr College", "level": "INTERMEDIATE-XII", "percentage": "86.7" },
+        { "year": "2017-2018", "institution": "Bhashyam High School", "level": "SSC-X", "cgpa": "9.70" }
+    ]
+}

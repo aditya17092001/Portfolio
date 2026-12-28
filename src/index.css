@@ -1,4 +1,4 @@
-@tailwind base;
+﻿@tailwind base;
 @tailwind components;
 @tailwind utilities;
 
@@ -17,3 +17,10 @@ html {
 body {
     -ms-overflow-style: none; /* IE and Edge */
 }
+
+/* Prevent horizontal overflow on small screens */
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
